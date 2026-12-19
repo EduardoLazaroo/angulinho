@@ -29,7 +29,6 @@ export class Produto implements OnInit {
     this.produtoService.list().subscribe((products) => {
       this.products = products;
       this.changeDetector.markForCheck();
-      console.log('Products loaded:', this.products);
     });
   }
 
